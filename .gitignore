@@ -9,8 +9,14 @@ env/
 # Modelos (archivos grandes)
 models/
 
-# Outputs de audio generados
-output/
+# Outputs de audio generados (excepto audios finales de ATISA)
+output/atisa_slides/
+output/atisa_dora_slide01_preview.*
+output/chatterbox_*.wav
+output/f5_*.wav
+output/kok_*.wav
+output/kokoro_*.wav
+output/piper_*.wav
 
 # Python
 __pycache__/
