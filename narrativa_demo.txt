@@ -1,0 +1,19 @@
+[NARRADOR]: Bienvenidos a un nuevo episodio donde exploramos el futuro de la inteligencia artificial y cómo está transformando nuestras vidas cotidianas.
+
+[HOST]: Hola a todos, bienvenidos. Hoy tenemos una conversación muy especial sobre inteligencia artificial aplicada a los negocios. ¿Cómo estás?
+
+[GUEST]: Muy bien, gracias por la invitación. Es un tema que me apasiona muchísimo y que vivo día a día en mi trabajo.
+
+[HOST]: Cuéntanos, ¿cuál crees que es el mayor cambio que la IA está trayendo al mundo empresarial en este momento?
+
+[GUEST]: Sin duda, la automatización inteligente. Ya no hablamos de automatizar tareas repetitivas solamente. Hoy la IA puede tomar decisiones complejas, analizar patrones en grandes volúmenes de datos y adaptarse en tiempo real.
+
+[HOST]: Es fascinante. Y para las pequeñas y medianas empresas, ¿cómo pueden aprovechar estas herramientas sin grandes presupuestos?
+
+[GUEST]: Esa es la parte más emocionante. Hoy existen herramientas open source, modelos accesibles en la nube, y plataformas de bajo código que permiten a cualquier empresa, sin importar su tamaño, implementar soluciones de IA.
+
+[HOST]: ¿Qué consejo le darías a alguien que quiere empezar hoy mismo?
+
+[GUEST]: Que empiece con un problema concreto. No intentes resolver todo al mismo tiempo. Identifica un proceso que consuma mucho tiempo, que sea repetitivo, y empieza ahí. Los resultados llegarán rápido y generarán confianza en el equipo.
+
+[NARRADOR]: Gracias por acompañarnos en este episodio. Recuerda que el futuro no es algo que nos pasa, es algo que construimos juntos. Hasta la próxima.

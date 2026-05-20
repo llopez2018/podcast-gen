@@ -1,0 +1,26 @@
+# Entornos virtuales
+.venv/
+kokoro-env/
+chatterbox-env/
+f5-env/
+venv/
+env/
+
+# Modelos (archivos grandes)
+models/
+
+# Outputs de audio generados
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Archivos generados / temporales
+*.tmp
+*.log
